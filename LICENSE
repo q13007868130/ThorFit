@@ -1,0 +1,138 @@
+ThorFit 非商业共享许可协议 1.0
+ThorFit Noncommercial Share-Alike License 1.0
+
+Copyright (c) 2026 ThorFit contributors
+
+本协议为 ThorFit 项目自定义的源码可见许可。中文正文为准，英文译文供参考。
+
+一、范围
+
+“本软件”指权利人依据本协议发布的 ThorFit 原创代码、构建脚本、文档、图形及
+上述内容编译而成的程序中由权利人享有权利的部分。“修改版”包括改名、重新
+打包、移植、修改以及复制本软件受保护内容而形成的衍生版本。未授予的权利
+由各权利人保留。
+
+二、授权
+
+在遵守本协议的前提下，权利人授予你全球性、非独占、免许可费的权利，允许
+你仅为非商业目的运行、学习、复制、编译、修改本软件，并免费分享本软件或
+修改版。仅私下修改、自用时，无须发布源码。
+
+三、禁止商业使用
+
+本协议不授予任何商业使用权。不得直接或间接将本软件或修改版用于营利、
+获取商业利益、收取报酬或支持商业经营活动。无论是否修改、是否单独定价、
+使用者是否为个人或非营利组织，这一限制均适用。禁止的用途包括但不限于：
+
+1. 销售、转售、出租、收费下载、付费解锁、订阅、会员专享或设置付费门槛。
+2. 借助本软件或修改版获取广告、推广、赞助、返佣、打赏等收入。
+3. 预装到销售或出租的设备，捆绑在商业固件、软件、商品或付费服务中，
+   或作为赠品、引流工具或其他促销手段。
+4. 以本软件或修改版提供收费安装、配置、代刷、维护、培训或技术支持。
+5. 在商业经营中内部部署、集成或使用本软件或修改版，即使不向外分发。
+
+四、分享与修改
+
+向他人提供本软件或修改版时，必须同时满足以下条件：
+
+1. 免费提供，保留原有版权、署名和许可声明，随附本协议全文。不得对
+   接收者依据本协议享有的权利增加限制。
+2. 发布修改版时，显著标明修改者、修改日期和主要变更，清楚表明该版本
+   由第三方修改。修改版须按照本协议相同条款授权，不得闭源分发。
+3. 分发 APK 或其他可执行版本时，须同时向所有接收者免费提供该版本的
+   完整对应源码，包括修改内容、构建脚本、必要配置和依赖获取说明。可以
+   随包提供，或在分发处提供无需付费、无需单独申请权限的有效下载链接。
+   链接在整个分发期间必须有效。公开分发时，源码也须公开。
+   源码不包括私人签名密钥、密码、令牌等秘密信息。
+
+五、第三方组件和法定权利
+
+第三方组件继续适用各自的许可，包括 vendor/Shizuku.LICENSE 所列的
+Shizuku 组件。不得删除适用的第三方声明。本协议不改变第三方独立授予的
+权利，不限制适用法律规定无须许可即可实施的行为，也不对独立实现的功能
+或公开的 Android 系统命令主张专有权。
+
+六、终止与免责声明
+
+违反本协议时，本协议授予你的权利自动终止。你应停止依据本协议使用和
+分发本软件及修改版。在适用法律允许的范围内，本软件按现状提供，不附带
+任何明示或默示保证。权利人不对使用或无法使用本软件造成的损失承担责任。
+本条不排除法律规定不得排除的责任。
+
+---
+
+English translation for reference. The Chinese text controls.
+
+1. Scope
+
+This custom source-available license covers the rights held by the licensors
+in the original ThorFit code, build scripts, documentation, graphics and
+compiled programs released under these terms (the Software). Modified
+versions include renamed, repackaged, ported or altered versions and other
+derivatives incorporating protected material from the Software. Each rights
+holder reserves all rights not granted here.
+
+2. Permission
+
+Subject to these terms, the licensors grant you worldwide, nonexclusive,
+royalty-free permission to run, study, copy, build and modify the Software
+solely for noncommercial purposes, and to share it or modified versions free
+of charge for those purposes. Private modifications for your own use do not
+require publication.
+
+3. No commercial use
+
+No commercial rights are granted. You may not use the Software or modified
+versions, directly or indirectly, for profit, commercial advantage, payment
+or business operations. This applies regardless of modification, separate
+pricing or the user's status as an individual or nonprofit. Prohibited uses
+include, without limitation:
+
+1. Sales, resale, rental, paid downloads, paid unlocks, subscriptions,
+   members-only paid access or other paywalls.
+2. Generating income through ads, promotion, sponsorship, referral fees or
+   tips using the Software or modified versions.
+3. Preinstallation on devices for sale or rent, bundling with commercial
+   firmware, software, products or paid services, or use as a giveaway,
+   marketing incentive or promotional tool.
+4. Paid installation, configuration, flashing, maintenance, training or
+   technical support involving the Software or modified versions.
+5. Internal deployment, integration or use in business operations, even
+   without external distribution.
+
+4. Sharing and changes
+
+When sharing the Software or modified versions you must meet all conditions:
+
+1. Distribute free of charge, preserve copyright, attribution and license
+   notices, and include this entire license. Do not impose additional
+   restrictions on recipients' rights under this license.
+2. Clearly label third-party modifications with the modifier, date and
+   summary of changes. License modified versions under the same terms.
+   Closed-source distribution of modified versions is prohibited.
+3. With every APK or other executable, provide every recipient free access
+   to the complete corresponding source for that version, including changes,
+   build scripts, required configuration and dependency instructions. Supply
+   it alongside the executable or provide a working download link at the
+   point of distribution, without payment or special access requests. Keep
+   the link working throughout distribution. Public distribution requires
+   public source access. Private signing keys, passwords, tokens and other
+   secrets are excluded.
+
+5. Third-party components and statutory rights
+
+Third-party components retain their respective licenses, including the
+Shizuku components covered by vendor/Shizuku.LICENSE. Preserve applicable
+third-party notices. This license does not alter rights independently
+granted by third parties or limit acts permitted by law without permission.
+It claims no exclusive rights over independently implemented functionality
+or publicly available Android system commands.
+
+6. Termination and disclaimer
+
+If you violate these terms, your permissions under this license terminate
+automatically. Cease use and distribution relying on these permissions.
+To the extent permitted by applicable law, the Software is provided as is,
+without express or implied warranty. Rights holders disclaim liability for
+loss from use or inability to use the Software. This does not exclude
+liability that cannot legally be excluded.
